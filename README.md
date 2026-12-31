@@ -42,7 +42,7 @@ Muse のスペース（Web アプリ）と定期実行エージェントを組�
 
 　
 
-## レース展開予想シミュレーター追加版
+## レース展開シミュレーター追加版
 
 <img width="320" alt="Screenshot_20261231-214655" src="https://github.com/user-attachments/assets/2be57ae8-e246-4952-9117-a7963dabf63b" />
 　
