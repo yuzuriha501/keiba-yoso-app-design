@@ -21,10 +21,14 @@ Muse のスペース（Web アプリ）と定期実行エージェントを組�
 - 予想は「枠順確定版」「再予想」「当日最終版」を版管理し、結果と照合して的中率・回収率を検証します。
 - Muse が取得した情報によっては、予想印の内容が導入者ごとにすべて異なる可能性があります。
 - 定期実行により、予定組み込みから結果取得までを自動化します。
+- レース展開シミュレーターは実装されているロジックによっては予想印に依存しますが、その試算結果が予想アプリ本体側の予想へは反映されない仕様です。<br>
+  (予想印による重み付けでシミュレートした内容で再度、予想結果を変更すると情報が循環して参照されてしまうため)
 
 　
 
 # スクリーンショット
+
+## 予想アプリ本体
 
 <img width="320" alt="Screenshot_20261220-164004" src="https://github.com/user-attachments/assets/ec7cb439-7677-4f05-a956-9f37ca1b8464" />
 　
@@ -36,6 +40,18 @@ Muse のスペース（Web アプリ）と定期実行エージェントを組�
 　
 <img width="320" alt="Screenshot_20261220-170649" src="https://github.com/user-attachments/assets/fbd3bfa8-cd11-4fa0-84bb-9f56df5e3cd1" />
 
+　
+
+## レース展開予想シミュレーター追加版
+
+<img width="320" alt="Screenshot_20261231-214655" src="https://github.com/user-attachments/assets/2be57ae8-e246-4952-9117-a7963dabf63b" />
+　
+<img width="320" alt="Screenshot_20261231-214858" src="https://github.com/user-attachments/assets/fc1e3be5-ee70-4e43-af26-fb0901fcc886" />
+　
+<img width="320" alt="Screenshot_20261231-214819" src="https://github.com/user-attachments/assets/d0bad693-d55d-45b2-aba9-cf8e691c8320" />
+　
+<img width="320" alt="Screenshot_20261231-214834" src="https://github.com/user-attachments/assets/49f75dc7-45b7-4391-a984-ba49710842c7" />
+　
 　
 
 ## ライセンス
